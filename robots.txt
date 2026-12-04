@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://manahji-edu-eg.github.io/alameldikoor/sitemap.xml
+Sitemap: https://alameldikoor.github.io/alameldikoor/sitemap.xml
